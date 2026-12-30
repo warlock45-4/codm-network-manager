@@ -1,12 +1,26 @@
-# CODM Network Manager
+# CODM Network Manager Dashboard
 
-## Dashboard
+## Profile Card
 
-- نمایش پروفایل‌ها
-- نمایش حجم مصرف‌شده
-- نمایش زمان اعتبار
-- نمایش تعداد کاربران مجاز
-- نمایش وضعیت هر پروفایل
+Name: CODM Turkey
+Region: Turkey
+Quota: 10 GB
+Validity: 30 Days
+Maximum Users: 1
 
-## Note
-Educational project only.
+## Statistics
+
+Used Traffic: 3 GB
+Remaining Traffic: 7 GB
+Status: Active
+
+## Dashboard Sections
+
+- My Profiles
+- Traffic Statistics
+- Expiration Date
+- User Management
+- Settings
+
+## Project Type
+Educational Dashboard Prototype
