@@ -4,125 +4,116 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>777 | مدیریت شبکه</title>
+<title>777 | مدیریت پروفایل</title>
 <style>
 *{box-sizing:border-box}
 body{
- margin:0;
- background:#090e18;
- color:#f3f6fc;
- font-family:Tahoma,Arial,sans-serif;
- padding:18px;
+ margin:0;padding:20px;
+ background:#090e18;color:#fff;
+ font-family:Tahoma,Arial;
 }
-header{
- text-align:center;
- padding:25px 10px;
-}
-.logo{
- font-size:55px;
- font-weight:900;
- color:#d9ff43;
- text-shadow:0 0 25px #a5ce25;
-}
-header p{color:#8e9bb0}
-.container{max-width:650px;margin:auto}
+main{max-width:650px;margin:auto}
+header{text-align:center;padding:20px}
+.logo{font-size:55px;color:#d9ff43;font-weight:900}
 .card{
- background:linear-gradient(145deg,#17243a,#101827);
+ background:#17243a;padding:20px;
  border:1px solid #293952;
- border-radius:17px;
- padding:20px;
- margin-bottom:16px;
- box-shadow:0 8px 25px #0005;
+ border-radius:15px;margin-bottom:16px;
 }
-h2{font-size:17px;color:#d9ff43}
-.info{
- display:flex;
- justify-content:space-between;
- border-bottom:1px solid #293952;
- padding:12px 0;
- gap:10px;
+h2{color:#d9ff43;font-size:18px}
+input,select{
+ width:100%;padding:13px;margin:8px 0;
+ background:#0c1422;color:white;
+ border:1px solid #35445c;border-radius:8px;
 }
-.info span:last-child{color:#b9c8dc}
-.number{
- font-size:35px;
- color:#d9ff43;
- font-weight:bold;
-}
-.bar{
- height:12px;
- background:#303b50;
- border-radius:20px;
- overflow:hidden;
- margin-top:15px;
-}
-.progress{
- width:30%;
- height:100%;
- background:#d9ff43;
-}
-.status{color:#75edaa}
 button{
- width:100%;
- padding:14px;
- border:0;
- border-radius:10px;
- background:#d9ff43;
- color:#101522;
- font-weight:bold;
- font-size:16px;
+ width:100%;padding:13px;
+ background:#d9ff43;color:#111;
+ border:0;border-radius:8px;
+ font-weight:bold;margin-top:8px;
 }
-footer{
- text-align:center;
- color:#65748b;
- font-size:12px;
- padding:20px;
+.profile{
+ padding:15px;margin-top:12px;
+ background:#0d1728;border-radius:10px;
 }
+small{color:#aab8ca}
 </style>
 </head>
 <body>
+<main>
 <header>
- <div class="logo">777</div>
- <h1>پنل مدیریت شبکه</h1>
- <p>مرکز مدیریت پروفایل‌های شبکه</p>
+<div class="logo">777</div>
+<h1>مدیریت پروفایل‌ها</h1>
+<p>پنل مدیریت شبکه</p>
 </header>
 
-<main class="container">
+<section class="card">
+<h2>افزودن پروفایل نمایشی</h2>
+<input id="name" placeholder="نام پروفایل">
+<select id="region">
+<option value="ترکیه">ترکیه</option>
+<option value="آلمان">آلمان</option>
+<option value="ایران">ایران</option>
+</select>
+<input id="quota" type="number" placeholder="حجم نمونه به گیگابایت">
+<input id="days" type="number" placeholder="اعتبار نمونه به روز">
+<button onclick="addProfile()">افزودن پروفایل</button>
+</section>
 
-<div class="card">
- <h2>اطلاعات پروفایل</h2>
- <div class="info"><span>نام پروفایل</span><span>CODM Turkey</span></div>
- <div class="info"><span>منطقه</span><span>ترکیه</span></div>
- <div class="info"><span>حجم کل</span><span>۱۰ گیگابایت</span></div>
- <div class="info"><span>اعتبار</span><span>۳۰ روز</span></div>
- <div class="info"><span>کاربران مجاز</span><span>۱ نفر</span></div>
-</div>
+<section class="card">
+<h2>پروفایل‌های من</h2>
+<div id="profiles"></div>
+</section>
 
-<div class="card">
- <h2>آمار مصرف اینترنت</h2>
- <div class="number">۳ گیگابایت</div>
- <p>مصرف‌شده از ۱۰ گیگابایت</p>
- <div class="bar"><div class="progress"></div></div>
- <div class="info"><span>باقی‌مانده</span><span>۷ گیگابایت</span></div>
-</div>
-
-<div class="card">
- <h2>وضعیت پروفایل</h2>
- <div class="info"><span>وضعیت</span><span class="status">فعال - نمونه</span></div>
- <div class="info"><span>زمان اعتبار</span><span>۳۰ روز - نمونه</span></div>
-</div>
-
-<div class="card">
- <h2>درباره پنل ۷۷۷</h2>
- <p>این پروژه یک نمونه آموزشی برای مدیریت اطلاعات شبکه است.</p>
- <p style="color:#ffcb78;font-size:12px">
- اطلاعات این نسخه آزمایشی هستند و اتصال واقعی VPN یا WireGuard ایجاد نمی‌کنند.
- </p>
-</div>
-
+<p style="color:#ffcb78;font-size:12px;text-align:center">
+این نسخه آزمایشی است؛ اطلاعات در مرورگر ذخیره می‌شوند و سرور واقعی یا اتصال WireGuard ایجاد نمی‌کنند.
+</p>
 </main>
 
-<footer>
-777 Network Manager © 2026
-</footer>
+<script>
+let profiles=[];
+
+function render(){
+ document.getElementById("profiles").innerHTML=
+ profiles.map((p,i)=>`
+ <div class="profile">
+ <h3>${escapeHTML(p.name)}</h3>
+ <p>منطقه: ${escapeHTML(p.region)}</p>
+ <p>حجم: ${p.quota} گیگابایت</p>
+ <p>اعتبار: ${p.days} روز</p>
+ <button onclick="removeProfile(${i})">حذف پروفایل</button>
+ </div>
+ `).join("") || "<small>هنوز پروفایلی اضافه نشده است.</small>";
+}
+function escapeHTML(s){
+ return String(s).replace(/[&<>"']/g,c=>({
+ "&":"&amp;","<":"&lt;",">":"&gt;",
+ '"':"&quot;","'":"&#39;"
+ }[c]));
+}
+function addProfile(){
+ let name=document.getElementById("name").value.trim();
+ let quota=Number(document.getElementById("quota").value);
+ let days=Number(document.getElementById("days").value);
+ if(!name||!Number.isInteger(quota)||quota<1||
+ !Number.isInteger(days)||days<1){
+ alert("اطلاعات معتبر وارد کن");
+ return;
+ }
+ profiles.push({
+ name,region:document.getElementById("region").value,
+ quota,days
+ });
+ document.getElementById("name").value="";
+ document.getElementById("quota").value="";
+ document.getElementById("days").value="";
+ render();
+}
+function removeProfile(i){
+ profiles.splice(i,1);
+ render();
+}
+render();
+</script>
 </body>
 </html>
