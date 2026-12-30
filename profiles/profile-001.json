@@ -1,0 +1,11 @@
+
+{
+  "profile_id": "001",
+  "name": "CODM Turkey",
+  "region": "Turkey",
+  "quota_gb": 10,
+  "validity_days": 30,
+  "max_users": 1,
+  "device": "Android",
+  "status": "educational"
+}
