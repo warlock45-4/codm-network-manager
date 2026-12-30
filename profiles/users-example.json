@@ -1,0 +1,15 @@
+{
+  "users": [
+    {
+      "user_id": 1,
+      "profile": "CODM Turkey",
+      "status": "active"
+    },
+    {
+      "user_id": 2,
+      "profile": "CODM Turkey",
+      "status": "active"
+    }
+  ],
+  "note": "Educational sample only"
+}
